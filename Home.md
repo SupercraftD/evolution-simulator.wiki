@@ -1,0 +1,2 @@
+Welcome to the evolution-simulator wiki!
+A simple evolution simulator made in p5.js. Inspiration taken from [this video](https://www.youtube.com/watch?v=N3tRFayqVtk), but all code and logic is original. 
