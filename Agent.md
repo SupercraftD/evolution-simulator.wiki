@@ -15,8 +15,7 @@ The x position the agent will move to next
 The y position the agent will move to next
 
 ## genes
-The genes for this agent. Find out how it works [here](#Brains)
-
+The genes for this agent. Scroll down for more details.
 ## flaggedForDeath
 if true, will not survive this generation
 
@@ -46,7 +45,13 @@ During random generation and mutations, the input types and parameters are chang
 The interneurons that take input from the input neurons and feeds output to the output neurons. Each interneuron also has a type, the same as inputs. Instead of corresponding to their output value, for the inters, this corresponds to the multiplier. Each interneuron takes input from the input neurons, multiplies it by the multiplier, then feeds it to its outputs. The outputs are listed after `F:` and separated by `;`. They can either be other interneurons `i` or motor (output) neurons `m`
 
 ## output
-The output neurons read the values fed to them by the interneurons and do actions accordingly.
+The output neurons read the values fed to them by the interneurons and do actions accordingly. Each neuron has a specific purpose.
+
+1. `Mw`: Move west. Decreases the X position by value
+2. `Me`: Move east. Increases the X position by value
+3. `Mn`: Move north. Decreases the Y position by value
+4. `Ms`: Move south. Increases the Y position by value
+5. `KILL`: If `enableKillNeuron = true`, kills the nearest different species agent if value is 1
 
 
 
