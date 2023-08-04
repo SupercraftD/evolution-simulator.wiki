@@ -3,4 +3,4 @@ A simple evolution simulator made in p5.js. Inspiration taken from [this video](
 ---
 Documentation on the main agent class is [here](Agent)
 
-
+See how it works and how to use it in the [overview](Overview)
