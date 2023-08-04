@@ -36,8 +36,11 @@ The color of the creature in RGB. Each species has a different color, and the co
 The inputs given to each creature's brain. Each of these inputs have a parameter following the initial character. They can be either a:
 
 `c` "Constant". Parameters: (One constant number)
+
 `r` "Random". Parameters: (min,max)
+
 `d` "Depends on the output of a function". Parameters: (name of function in a table)
+
 The current functions are:
     1. distanced, returns 1 if the closest other agent is closer than 2, else 0
     2. distanceToPoint, returns 1 if the distance to (60,30) is less than 30, else 0
