@@ -15,7 +15,7 @@ The x position the agent will move to next
 The y position the agent will move to next
 
 ## genes
-The genes for this agent. Find out how it works [here](Brains)
+The genes for this agent. Find out how it works [here](#Brains)
 
 ## flaggedForDeath
 if true, will not survive this generation
@@ -23,7 +23,7 @@ if true, will not survive this generation
 ## hasKilled
 if true, cannot kill again this generation
 
-##speed
+## speed
 the distance between the current x and y and the mx and my (before checking for collisions or out of bounds)
 
 # Brains
