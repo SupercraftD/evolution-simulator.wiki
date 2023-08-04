@@ -38,6 +38,11 @@ The inputs given to each creature's brain. Each of these inputs have a parameter
 `c` "Constant". Parameters: (One constant number)
 `r` "Random". Parameters: (min,max)
 `d` "Depends on the output of a function`. Parameters: (name of function in a table)
+The current functions are:
+    1. distanced, returns 1 if the closest other agent is closer than 2, else 0
+    2. distanceToPoint, returns 1 if the distance to (60,30) is less than 30, else 0
+    3. getTime, returns the time (increases by 0.5 every frame)
+You can add your own functions in the table inside `agent.js`
 
 During random generation and mutations, the input types and parameters are changed but not where it feeds to. The last number in the input corresponds to the index of the interneuron the input will feed to.
 
